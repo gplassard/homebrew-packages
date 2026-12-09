@@ -10,8 +10,8 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@gplassard/projen-extensions": "^0.1.99",
-    "projen": "^0.105.15"
+    "@gplassard/projen-extensions": "^0.1.103",
+    "projen": "^0.105.24"
   },
   "dependencies": {
     "@octokit/rest": "^22.0.1"
